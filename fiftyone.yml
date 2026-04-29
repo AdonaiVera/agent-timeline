@@ -1,0 +1,9 @@
+name: voxel51/agent-timeline
+version: "0.1.0"
+description: "Pipeline Timeline — visual tool-call timeline for voxel-data-agent conversations"
+fiftyone:
+  version: ">=1.0.0"
+license: "Apache-2.0"
+js_bundle: app/dist/index.umd.js
+operators:
+  - load_agent_timeline
