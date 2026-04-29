@@ -5,7 +5,11 @@ step-by-step pipeline flow of every
 [Voxel Data Agent](https://github.com/voxel51/voxel-data-agent) conversation as
 an interactive node graph — similar to a ComfyUI workflow diagram.
 
-<!-- VIDEO PLACEHOLDER -->
+
+
+https://github.com/user-attachments/assets/c9d3eb74-b56f-4be6-9fde-328e6a824326
+
+
 
 ## Overview
 
